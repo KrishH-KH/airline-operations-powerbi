@@ -10,9 +10,9 @@ An end-to-end SQL + Power BI dashboard analyzing 1,000 flights across OTP, delay
 - **Total Revenue:** ₹92.1 Cr
 
 ## Dashboard Preview
-![Executive Overview](screenshots/page1_executive_overview.png)
-![Route & Fleet Performance](screenshots/page2_route_fleet.png)
-![Delay Causes](screenshots/page3_delay_causes.png)
+![Executive Overview](screenshots/page1_executive_overview.jpeg)
+![Route & Fleet Performance](screenshots/page2_route_fleet.jpeg)
+![Delay Causes](screenshots/page3_delay_causes.jpeg)
 
 ## How to Run & Refresh Live from Database
 1. Run `database/schema_and_seed.sql` in your SQL database.
