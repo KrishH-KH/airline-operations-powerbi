@@ -1,0 +1,16 @@
+﻿airport_id,iata_code,airport_name,city,state,region,is_major_hub
+1,DEL,Indira Gandhi International Airport,New Delhi,Delhi,North,Yes
+2,BOM,Chhatrapati Shivaji Maharaj International Airport,Mumbai,Maharashtra,West,Yes
+3,BLR,Kempegowda International Airport,Bengaluru,Karnataka,South,Yes
+4,HYD,Rajiv Gandhi International Airport,Hyderabad,Telangana,South,Yes
+5,MAA,Chennai International Airport,Chennai,Tamil Nadu,South,Yes
+6,CCU,Netaji Subhas Chandra Bose International Airport,Kolkata,West Bengal,East,Yes
+7,AMD,Sardar Vallabhbhai Patel International Airport,Ahmedabad,Gujarat,West,No
+8,PNQ,Pune Airport,Pune,Maharashtra,West,No
+9,GOX,Manohar International Airport,Mopa (Goa),Goa,West,No
+10,IXC,Shaheed Bhagat Singh International Airport,Chandigarh,Chandigarh,North,No
+11,COK,Cochin International Airport,Kochi,Kerala,South,No
+12,JAI,Jaipur International Airport,Jaipur,Rajasthan,North,No
+13,LKO,Chaudhary Charan Singh International Airport,Lucknow,Uttar Pradesh,North,No
+14,GAU,Lokpriya Gopinath Bordoloi International Airport,Guwahati,Assam,East,No
+15,BBI,Biju Patnaik International Airport,Bhubaneswar,Odisha,East,No
